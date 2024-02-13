@@ -4,4 +4,4 @@ Hola Mundo
 
 
 ### Para mayor información
-escribame aquí
+[Escribame aquí](Contact)
